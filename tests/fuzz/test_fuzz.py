@@ -4,8 +4,8 @@ from __future__ import annotations
 
 import json
 
-from fcc_rmd_stir_shaken_gate import validate_pidf_lo_xml, verify_passport_jws
-from fcc_rmd_stir_shaken_gate.mcp_server import MAX_FRAME_BYTES, handle_request
+from stirshaken_gate import validate_pidf_lo_xml, verify_passport_jws
+from stirshaken_gate.mcp_server import MAX_FRAME_BYTES, handle_request
 
 
 def test_fuzz_malformed_jws_tokens_never_crash() -> None:

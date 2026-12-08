@@ -37,4 +37,4 @@ __all__ = [
     "verify_passport_jws",
 ]
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"

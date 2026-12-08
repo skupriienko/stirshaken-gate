@@ -1,4 +1,4 @@
-"""Open-core dual-contour license guard for fcc-rmd-stir-shaken-gate."""
+"""Open-core dual-contour license guard for stirshaken-gate."""
 
 from __future__ import annotations
 

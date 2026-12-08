@@ -6,9 +6,9 @@ import io
 import json
 from pathlib import Path
 
-from fcc_rmd_stir_shaken_gate import build_passport_jws
-from fcc_rmd_stir_shaken_gate.cli import main as cli_main
-from fcc_rmd_stir_shaken_gate.mcp_server import MCP_PROTOCOL_VERSION, serve_stdio
+from stirshaken_gate import build_passport_jws
+from stirshaken_gate.cli import main as cli_main
+from stirshaken_gate.mcp_server import MCP_PROTOCOL_VERSION, serve_stdio
 
 
 def test_integration_cli_end_to_end(tmp_path: Path) -> None:

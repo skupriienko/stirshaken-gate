@@ -1,4 +1,4 @@
-"""CLI entrypoint for fcc-rmd-stir-shaken-gate."""
+"""CLI entrypoint for stirshaken-gate."""
 
 from __future__ import annotations
 
@@ -17,7 +17,7 @@ from .models import RmdFiling
 
 def _build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="fcc-rmd-stir-shaken-gate",
+        prog="stirshaken-gate",
         description="US FCC RMD, STIR/SHAKEN PASSporT JWS, and NENA NG911 i3 PIDF-LO Gate",
     )
     sub = parser.add_subparsers(dest="command", required=True)

@@ -7,7 +7,7 @@ import hmac
 
 import pytest
 
-from fcc_rmd_stir_shaken_gate import (
+from stirshaken_gate import (
     RmdFiling,
     build_passport_jws,
     check_license,

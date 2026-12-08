@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "fcc-rmd-stir-shaken-gate"
-version = "0.1.0"
-description = "US FCC Robocall Mitigation Database (RMD), STIR/SHAKEN RFC 8225 PASSporT JWS Attestation (A/B/C), and NENA NG911 i3 PIDF-LO Civic/Geodetic Location Gate"
+name = "stirshaken-gate"
+version = "0.1.1"
+description = "Stop carrier call-blocking and FCC RMD enforcement actions before deployment. Validates FCC Robocall Mitigation filings, RFC 8225 PASSporT JWS attestations (A/B/C), and NENA NG911 PIDF-LO XML."
 readme = "README.md"
 authors = [
   { name = "Serhii Kupriienko", email = "61395455+skupriienko@users.noreply.github.com" }
@@ -38,14 +38,14 @@ classifiers = [
 dependencies = []
 
 [project.scripts]
-fcc-rmd-stir-shaken-gate = "fcc_rmd_stir_shaken_gate.cli:main"
-fcc-rmd-stir-shaken-gate-mcp = "fcc_rmd_stir_shaken_gate.mcp_server:main"
+stirshaken-gate = "stirshaken_gate.cli:main"
+stirshaken-gate-mcp = "stirshaken_gate.mcp_server:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.setuptools.package-data]
-fcc_rmd_stir_shaken_gate = ["py.typed"]
+stirshaken_gate = ["py.typed"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -62,3 +62,7 @@ select = ["E", "F", "I", "UP", "B", "SIM"]
 python_version = "3.11"
 strict = true
 warn_unused_configs = true
+
+[tool.mutmut]
+paths_to_mutate = ["src/stirshaken_gate"]
+tests_dir = ["tests"]

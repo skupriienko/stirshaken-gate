@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from fcc_rmd_stir_shaken_gate import (
+from stirshaken_gate import (
     build_passport_jws,
     validate_pidf_lo_xml,
     verify_passport_jws,
